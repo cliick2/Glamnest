@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <title>Glamnest</title>
+        <meta name="claude:search" content="Glamnest is a fashion landing page with an illustrated header, ten short styling tips and a disclaimer in the footer.">
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond&family=Figtree&display=swap" rel="stylesheet">
+        <style>
+        :root {
+            box-sizing: border-box;
+            padding-top: env(safe-area-inset-top, 0px);
+            padding-bottom: env(safe-area-inset-bottom, 0px);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #fbf4ee;
+            color: #3b1f2b;
+            font: 17px/1.7 Figtree, sans-serif;
+        }
+
+        h1, h2, .logo {
+            font-family: 'Cormorant Garamond', serif;
+            line-height: 1.15;
+            margin: 0 0 .4em;
+        }
+
+        h1 {
+            font-size: clamp(2.3rem, 6vw, 4.2rem);
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: #94586a;
+        }
+
+        .logo {
+            font-size: 2rem;
+        }
+
+        .wrap {
+            max-width: 1040px;
+            margin: auto;
+            padding: 32px 20px;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        svg {
+            display: block;
+            width: 100%;
+            height: auto;
+            background: #e9ded8;
+        }
+
+        footer {
+            background: #3b1f2b;
+            color: #f3eef0;
+            font-size: .9rem;
+        }
+
+        .list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 22px;
+        }
+
+        .item {
+            background: #fff;
+            color: #3b1f2b;
+            padding: 34px 26px;
+            text-align: center;
+            border: 1px solid #b8893b;
+            outline: 1px solid #b8893b;
+            outline-offset: -8px;
+        }
+        </style>
+    </head>
+
+    <body>
+        <!-- Heading section -->
+        <header class="wrap center">
+            <p class="logo">Glamnest</p>
+            <h1>Elegance for your special days</h1>
+            <p>Occasion wear, jewellery and grooming ideas for weddings, parties and festive evenings.</p>
+        </header>
+
+        <!-- Fashion illustration -->
+        <svg viewBox="0 0 1200 400" role="img" aria-label="Fashion illustration">
+            <path d="M300 100v-20a14 14 0 1 0-14-14M300 100l-75 45h150Z" fill="none" stroke="#b8893b" stroke-width="7"/>
+            <path d="M575 90h50l-10 70 55 190h-140l55-190Z" fill="#94586a"/>
+            <path d="M865 250a35 40 0 0 1 70 0" fill="none" stroke="#b8893b" stroke-width="10"/>
+            <path d="M840 245h120l14 105h-148Z" fill="#b8893b"/>
+        </svg>
+
+        <!-- 10 keyword sections -->
+        <main class="wrap list">
+
+            <section class="item">
+                <h2>Find Your Best Match</h2>
+                <p>Choose outfits that suit the event, the weather and your comfort.</p>
+            </section>
+
+            <section class="item">
+                <h2>Explore New Possibilities</h2>
+                <p>A saree can be draped in many styles for a fresh look.</p>
+            </section>
+
+            <section class="item">
+                <h2>Make A Choice Today</h2>
+                <p>Decide the outfit early so there is time for alterations.</p>
+            </section>
+
+            <section class="item">
+                <h2>Find the Right Solution</h2>
+                <p>A good tailor can make a simple piece fit beautifully.</p>
+            </section>
+
+            <section class="item">
+                <h2>Browse Our Collection</h2>
+                <p>Think in sets: outfit, footwear, jewellery and bag.</p>
+            </section>
+
+            <section class="item">
+                <h2>Learn More Online</h2>
+                <p>Read care guides for silk, chiffon and embellished fabrics.</p>
+            </section>
+
+            <section class="item">
+                <h2>Make Every Click Count</h2>
+                <p>When shopping online, check the size chart and seller details.</p>
+            </section>
+
+            <section class="item">
+                <h2>Discover Your Next Pick</h2>
+                <p>Statement earrings can brighten a plain outfit.</p>
+            </section>
+
+            <section class="item">
+                <h2>Your Search Ends Here</h2>
+                <p>Keep a festive box with your favourite accessories ready.</p>
+            </section>
+
+            <section class="item">
+                <h2>A New Choice Awaits</h2>
+                <p>Re-wear occasion pieces with a different blouse or dupatta.</p>
+            </section>
+
+        </main>
+
+        <!-- Footer and disclaimer -->
+        <footer>
+            <div class="wrap">
+                <strong>Disclaimer</strong>
+                <p>Glamnest shares general fashion information and inspiration only. Colours, fabrics, sizes, prices and availability can differ between sellers, so please confirm the details before you buy. Illustrations are for representation only and do not show actual products. Glamnest is not responsible for any loss or inconvenience arising from reliance on this content.</p>
+                <p>© 2026 Glamnest</p>
+            </div>
+        </footer>
+    </body>
+
+</html>
